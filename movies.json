@@ -1,0 +1,34 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "77b7",
+      "title": "gjhg",
+      "genre": "hjjhgj",
+      "year": 566
+    },
+    {
+      "id": "1082",
+      "title": "ftrdrt",
+      "genre": "vghvg",
+      "year": 3456
+    }
+  ]
+}
